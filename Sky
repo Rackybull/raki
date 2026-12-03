@@ -83,3 +83,7 @@ http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92
 http://172.16.234.30:8090/FST7/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-bangla-hd.png" group-title="ইন্ডিয়ান বাংলা",কালারস বাঙলা
 http://172.16.234.30:8090/FST3/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1tsQBsHt/20260918-142129.png" group-title="Bangladesh",Colors HD 🔥
+http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/151074.ts
+#EXTINF:-1 tvg-id="ColorsCineplex.in@SD" tvg-logo="https://i.postimg.cc/FzGs37XF/20260917-183735.png" group-title="MOVIE 🍿",Colors Cineplex FHD
+http://markethelp1.com:80/live/sree1602/9196sree/867.ts
